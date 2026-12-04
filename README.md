@@ -16,6 +16,8 @@ Built for the **Snapdragon® Multiverse Hackathon** (Bangalore) - Top 50
 Teams (India level), Phase 2 build.
 
 **After the build phase ended, our team was selected among the top 8 finalists out of all 50 teams and presented live on stage in the final battle - finishing 2nd overall, just 0.5 points behind 1st place.**
+
+
 [![Behind DevMesh](https://img.shields.io/badge/Behind-DevMesh-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/towards-artificial-intelligence/devmesh-the-ai-code-reviewer-that-never-touches-the-cloud-77c3f861891d?sharedUserId=hardikjp7)
 
 ---
